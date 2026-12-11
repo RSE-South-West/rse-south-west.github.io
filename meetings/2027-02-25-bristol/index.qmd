@@ -1,0 +1,33 @@
+---
+title: Meeting of South West RSEs at the University of Bristol
+---
+
+**When**: Thursday 25th February 2027, (timings TBC)
+
+**Where**: University of Bristol
+
+We are pleased to be hosting the first RSE South West meeting of 2027.
+This in-person event will showcase interesting and relevant topics and enable attendees to share knowledge and build networks.
+
+This meeting aims to complement the annual [RSECon](https://rsecon26.society-rse.org/) conference and be useful to those in the South West of the UK, especially those who are not part of a larger RSE group.
+
+All are welcome, whether or not you are from the South West of the UK, and whether or not you [self-define as a Research Software Engineer (RSE)](https://society-rse.org/what-is-an-rse/).
+
+## Registration
+
+[Register to attend (opens soon)](#){.btn .btn-primary .disabled}
+
+**Deadline for submission of talks: Sunday 31 January 2027**  
+**Registration closes: Sunday 7 February 2027**
+
+## Code of conduct
+
+All participants are expected to adhere to the [Society of RSE code of conduct for events](https://society-rse.org/about/policies/code-of-conduct/).
+
+## Contact Organisers
+
+This event is being organised by the [Jean Golding Institute](https://www.bristol.ac.uk/golding/) at the University of Bristol.
+
+The easiest way to communicate with everyone is via the [#rse-south-west](https://ukrse.slack.com/archives/C085EGAULJ3) channel on the UK RSE Slack instance.
+
+If you would rather send us an email, please contact: <rse-south-west@bristol.ac.uk>.

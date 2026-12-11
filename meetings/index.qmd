@@ -8,7 +8,7 @@ These meetings aim to complement the annual RSE conference and be useful to thos
 
 # Upcoming meeting
 
-* TBC (Expected late 2026 or early 2027)
+* [University of Bristol, 25th February 2027](2027-02-25-bristol/index.qmd)
 
 # Previous meetings
 

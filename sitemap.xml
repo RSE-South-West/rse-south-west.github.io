@@ -1,55 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rse-south-west.society-rse.org/meetings/2026-02-20-exeter/exeter-meeting-blog.html</loc>
-    <lastmod>2026-11-20T18:04:07.389Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rse-south-west.society-rse.org/meetings/2026-07-31-bath/bath-meeting-blog.html</loc>
-    <lastmod>2026-11-20T18:04:07.395Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rse-south-west.society-rse.org/meetings/2026-07-31-bath/talks.html</loc>
-    <lastmod>2026-11-20T18:04:07.396Z</lastmod>
+    <loc>https://rse-south-west.society-rse.org/index.html</loc>
+    <lastmod>2026-12-11T17:15:49.274Z</lastmod>
   </url>
   <url>
     <loc>https://rse-south-west.society-rse.org/meetings/2025-06-23-bristol/index.html</loc>
-    <lastmod>2026-11-20T18:04:07.375Z</lastmod>
+    <lastmod>2026-12-11T17:15:49.280Z</lastmod>
   </url>
   <url>
-    <loc>https://rse-south-west.society-rse.org/meetings/2025-02-10-met-office/index.html</loc>
-    <lastmod>2026-11-20T18:04:07.371Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rse-south-west.society-rse.org/index.html</loc>
-    <lastmod>2026-11-20T18:04:07.370Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rse-south-west.society-rse.org/contact/index.html</loc>
-    <lastmod>2026-11-20T18:04:07.370Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rse-south-west.society-rse.org/join/index.html</loc>
-    <lastmod>2026-11-20T18:04:07.370Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rse-south-west.society-rse.org/meetings/next_meeting.html</loc>
-    <lastmod>2026-11-20T18:04:07.425Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rse-south-west.society-rse.org/meetings/2025-06-23-bristol/discussion.html</loc>
-    <lastmod>2026-11-20T18:04:07.371Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rse-south-west.society-rse.org/meetings/index.html</loc>
-    <lastmod>2026-11-20T18:04:07.425Z</lastmod>
+    <loc>https://rse-south-west.society-rse.org/meetings/2026-07-31-bath/talks.html</loc>
+    <lastmod>2026-12-11T17:15:49.306Z</lastmod>
   </url>
   <url>
     <loc>https://rse-south-west.society-rse.org/meetings/2026-07-31-bath/index.html</loc>
-    <lastmod>2026-11-20T18:04:07.396Z</lastmod>
+    <lastmod>2026-12-11T17:15:49.306Z</lastmod>
   </url>
   <url>
     <loc>https://rse-south-west.society-rse.org/meetings/2026-02-20-exeter/index.html</loc>
-    <lastmod>2026-11-20T18:04:07.390Z</lastmod>
+    <lastmod>2026-12-11T17:15:49.299Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/meetings/2025-02-10-met-office/index.html</loc>
+    <lastmod>2026-12-11T17:15:49.276Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/join/index.html</loc>
+    <lastmod>2026-12-11T17:15:49.274Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/contact/index.html</loc>
+    <lastmod>2026-12-11T17:15:49.274Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/meetings/2027-02-25-bristol/index.html</loc>
+    <lastmod>2026-12-11T17:15:49.342Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/meetings/next_meeting.html</loc>
+    <lastmod>2026-12-11T17:15:49.342Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/meetings/2026-02-20-exeter/exeter-meeting-blog.html</loc>
+    <lastmod>2026-12-11T17:15:49.298Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/meetings/2026-07-31-bath/bath-meeting-blog.html</loc>
+    <lastmod>2026-12-11T17:15:49.305Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/meetings/index.html</loc>
+    <lastmod>2026-12-11T17:15:49.342Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rse-south-west.society-rse.org/meetings/2025-06-23-bristol/discussion.html</loc>
+    <lastmod>2026-12-11T17:15:49.276Z</lastmod>
   </url>
 </urlset>

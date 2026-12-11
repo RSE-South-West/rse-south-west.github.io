@@ -1,150 +1,10 @@
 [
   {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome to RSE South West",
     "section": "",
-    "text": "This report was jointly authored by Ruxandra Neatu, Tom Hawes, Kolen Cheung and Jeremy Pike.\nThe third RSE South West meeting took place at the University of Exeter, bringing together 52 participants from across the region. The programme featured two keynote talks and 12 short talks (5–10 minutes) organised around three themes: “Community and Recognition in RSE”, “Methods, Practices, and Tools” in Research Software, and “Beyond Academia”. The event was funded by the Society of Research Software Engineering through their Events & Initiatives Grant, and we would like to extend a big thank you for their support."
-  },
-  {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#keynote-talks",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#keynote-talks",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
-    "section": "Keynote Talks",
-    "text": "Keynote Talks\nWe kicked off promptly at 10am with our first keynote speaker, Emma Hogan from the Met Office. Her interactive talk kept the audience engaged while also gathering live insights into people’s views on Scrum and collaboration with research teams.\nThe second keynote was delivered by Tom Green and Ana Price from Bristol Centre for Supercomputing (BriCS), home to the Isambard-AI and Isambard 3 systems. Their talk explored how modern HPC centres are reshaping roles to bridge systems administration and research software engineering, enabling researchers to work more effectively with increasingly complex software environments."
-  },
-  {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#community-and-recognition-in-rse",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#community-and-recognition-in-rse",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
-    "section": "Community and Recognition in RSE",
-    "text": "Community and Recognition in RSE\nWe then moved into our first session of short talks, themed “Community and Recognition in RSE”. The session highlighted the many ways RSEs build and sustain communities across institutions and disciplines. A presentation on JOSS from Warrick Ball emphasised opportunities for RSEs to take the lead on research software publications and gain recognition for their contributions.\nSpeakers also introduced several teams and initiatives that support researchers and strengthen the RSE community. We heard about the RSE group at the University of Bath from Stephen Cook, the NERC Earth Observation Data Analysis and AI Service at Plymouth Marine Laboratory from Dan Clewley, and climate services work at the Met Office from Daniel Cubbon.\nMichael Pei highlighted the RSE-supported server infrastructure at the Bristol Composites Institute. Nicole Whippey gave an update on the X-Cited and GW4 initiatives from the University of Exeter, both of which aim to foster collaboration and connections across institutions."
-  },
-  {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#lunch-and-walk",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#lunch-and-walk",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
-    "section": "Lunch and Walk",
-    "text": "Lunch and Walk\nWe had a buffet lunch in the foyer and common area, which made for great socialising and networking with both new and familiar colleagues. Fortunately, the weather held out, and we were able to get some fresh air with a short walk around the Reed Hall gardens, which were showing the first signs of spring with banks of early spring flowers."
-  },
-  {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#methods-practices-and-tools-in-research-software",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#methods-practices-and-tools-in-research-software",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
-    "section": "Methods, Practices, and Tools in Research Software",
-    "text": "Methods, Practices, and Tools in Research Software\nSession 2 featured four fantastic lighting talks focused on “Methods, Practices, and Tools” in Research Software in an action packed 30 minutes!\nJames Frost (Met Office) opened with a showcase on automatically testing web interfaces with Playwright, highlighting the growing need for reliable, automated UI validation in RSE projects.\nKieren Pitts (University of Bristol) then demonstrated a Telegram bot that delivers seasonal climate forecasts directly to users, illustrating how messaging platforms can simplify the process.\nTom Bending (University of Exeter) discussed efforts to accelerate astrophysical simulations on GPUs, focussing on the challenges of adapting decades‑old CPU‑optimised code and showing some fascinating videos of star cluster formation.\nFinally, Fred Wobus (University of Exeter) explored whether an MCP server could serve as a flexible alternative to traditional command‑line clients, which was motivated by a project with Defra."
-  },
-  {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#beyond-academia",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#beyond-academia",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
-    "section": "Beyond Academia",
-    "text": "Beyond Academia\nThe afternoon saw a session focussing on research software engineering outside of academia.\nJack Feltham from Syngenta spoke about working as a bioinformatician in the life sciences industry. He compared industry and academia, noting that academia often focuses on deep, exploratory work in small groups, while industry work typically involves multiple projects with a stronger emphasis on collaboration.\nJacob Tomlinson from NVIDIA then introduced GPU-accelerated data science with the RAPIDS libraries from the CUDA-X ecosystem. He highlighted how RAPIDS allows Python developers to use GPUs alongside familiar tools such as Pandas and Scikit-Learn without writing CUDA kernels.\nThroughout the event, both speakers emphasised that industry is not one monolithic entity and that there is a lot of variety in the work being done, encouraging us to bear this in mind when talking about how things are done in industry vs academia."
-  },
-  {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#the-panel-discussion-quality-and-reproducibility-in-academia-and-industry",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#the-panel-discussion-quality-and-reproducibility-in-academia-and-industry",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
-    "section": "The Panel Discussion: Quality and Reproducibility in Academia and Industry",
-    "text": "The Panel Discussion: Quality and Reproducibility in Academia and Industry\nThe day concluded with a panel discussion on “Quality and Reproducibility in Academia and Industry”, featuring Emma Hogan (Met Office), Jacob Tomlinson (NVIDIA), Jack Feltham (Syngenta), and Dan Clewley (Plymouth Marine Laboratory), chaired by Kolen Cheung (University of Exeter).\nA clear consensus emerged: both academia and industry value quality and reproducibility, but the real challenge lies in balancing practices such as testing, documentation, and reproducibility with delivering results under time pressure. As Emma noted, drawing on Agile principles, the level of investment should ultimately be guided by stakeholder value. Ultimately reproducibility is a matter of degree, and that choosing the appropriate level for a given project is a skill every RSE must develop.\nThe discussion ended on a thought-provoking note when Jacob observed that much of industry’s open-source work, including GPU-accelerated software at NVIDIA, is developed in the open and subject to public scrutiny, whereas much academic work still happens behind closed doors."
-  },
-  {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#pub-trip",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#pub-trip",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
-    "section": "Pub Trip!",
-    "text": "Pub Trip!\nOverall, it was a vibrant day, with the talks giving participants plenty to discuss as conversations continued into the pub at The Imperial, conveniently located on the way to Exeter St Davids station."
-  },
-  {
-    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#acknowledgement",
-    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#acknowledgement",
-    "title": "Meeting report — University of Exeter (20 Feb 2026)",
-    "section": "Acknowledgement",
-    "text": "Acknowledgement\nWe’re grateful to the Society of Research Software Engineering for providing financial support for this meeting.\n\n\n\nSociety of RSE logo (resized), used with permission. See https://society-rse.org/trademark-and-logo-policy/ for terms of use."
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html",
-    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html",
-    "title": "Meeting report — University of Bath 31st July 2026",
-    "section": "",
-    "text": "This report was authored by Stephen Cook.\nThe fourth RSE South West regional group meeting took place on 31st July 2026. A total of 54 RSEs and people with related job-roles attended the in-person event at the University of Bath, hosted and organised by its RSE Facility. The event was funded by the Society of Research Software Engineering Events and Initiatives Grant.\nThe day involved one keynote talk, 16 talks and one discussion session. Attendees came from Universities (Bath, Bristol, Exeter, UWE and Swansea) as well as industry including the Met Office, Plymouth Marine Laboratory and DAFNI."
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html#talks",
-    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html#talks",
-    "title": "Meeting report — University of Bath 31st July 2026",
-    "section": "Talks",
-    "text": "Talks\nFollowing introductions from Stephen Cook representing the University of Bath and James Thomas representing RSE South West, Ed Bennett of Swansea University gave the keynote talk on the SHAREing network. Swansea had not previously been represented in the regional group meetings, and his engaging talk was well received and followed by questions from the room.\nThe other morning talks mostly had a “group introduction” theme, with presentations from Bath’s Institute for Mathematical Innovation, Bristol’s upcoming Mathematics Innovation Initiative, a space weather group at the Met Office, then ending with two talks from DAFNI. The two mathematical innovation groups represent teams with different concerns to those of RSEs, but similar models.\nThe afternoon was split into two presentation sessions broadly themed around projects and HPC. We heard from an SSI fellow from Cardiff University, four talks from University of Bristol, three from University of Bath, two from the Met Office and one from Red Oak Consulting. We closed out the day with a Padlet discussion session on use of GenAI for coding.\nAll abstracts and slides from the day, along with recordings from previous events, can be found on the meetings page for the regional group."
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html#breaks-and-social",
-    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html#breaks-and-social",
-    "title": "Meeting report — University of Bath 31st July 2026",
-    "section": "Breaks and Social",
-    "text": "Breaks and Social\nBetween sessions, attendees networked over hot drinks. Lunch was provided as a choose-your-own packed lunch which was taken outside to enjoy the weather.\nFollowing the event discussions continued over drinks and pizza at The Bell Inn in Bath."
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html#feedback",
-    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html#feedback",
-    "title": "Meeting report — University of Bath 31st July 2026",
-    "section": "Feedback",
-    "text": "Feedback\nEarly feedback is generally positive and suggests a desire for more emphasis on networking and discussion time at future events. There are already discussions as to a venue for the next event, so watch this space!"
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html#acknowledgement",
-    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html#acknowledgement",
-    "title": "Meeting report — University of Bath 31st July 2026",
-    "section": "Acknowledgement",
-    "text": "Acknowledgement\nThanks to the presenters for the great variety and quality of talks.\nWe’re grateful to the Society of Research Software Engineering for providing financial support for this meeting.\n\n\n\nSociety of RSE logo (resized), used with permission. See https://society-rse.org/trademark-and-logo-policy/ for terms of use."
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/talks.html",
-    "href": "meetings/2026-07-31-bath/talks.html",
-    "title": "Speakers and Talks - RSE South West at the University of Bath",
-    "section": "",
-    "text": "Speaker details for talks in the Friday 31st July 2026 programme."
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/talks.html#introduction",
-    "href": "meetings/2026-07-31-bath/talks.html#introduction",
-    "title": "Speakers and Talks - RSE South West at the University of Bath",
-    "section": "Introduction",
-    "text": "Introduction\n\nStephen Cook\nAffiliation: University of Bath\nTalk: Introduction to the event\n\n\nJames Thomas\nAffiliation: Jean Golding Institute, University of Bristol\nTalk: Intro to the RSE South West mailing list and website"
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/talks.html#keynote",
-    "href": "meetings/2026-07-31-bath/talks.html#keynote",
-    "title": "Speakers and Talks - RSE South West at the University of Bath",
-    "section": "Keynote",
-    "text": "Keynote\n\nEd Bennett\nAffiliation: University of Swansea\nTalk: SHAREing"
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/talks.html#contributed-talks-1",
-    "href": "meetings/2026-07-31-bath/talks.html#contributed-talks-1",
-    "title": "Speakers and Talks - RSE South West at the University of Bath",
-    "section": "Contributed Talks 1",
-    "text": "Contributed Talks 1\n\nTom Burnett\nAffiliation: University of Bath\nTalk: An Introduction to the IMI\nSummary: The Institution for Mathematical Innovation (IMI) adds value and Impact to research, creating interdisciplinary connections through the power of modelling, data science, and machine learning. We achieve this via the inclusion of Mathematical Innovation Research Associates (MIRAs) on grant submissions, through industrial and academic partnerships, and by supporting research excellence through our small grant scheme and grant enhancements.\n\n\nMiquel Perello Nieto\nAffiliation: University of Bristol\nTalk: Launching our Mathematics Innovation Initiative\nSummary: A team of academics and researchers from the University of Bristol is planning to create an Innovation Centre in Mathematics to help researchers connect with businesses, industry and government. The new team of Innovation Research Associates will bring mathematical insights into real-world projects and help organisations solve complex challenges.\n(slides)\n\n\nWilf Wilson\nAffiliation: Met Office\nTalk: SSEs in Space Weather at the Met Office\nSummary: Space weather forecasting is a relatively new area at the Met Office, and has been growing in recent years, including with the addition of Scientific Software Engineers. There are now three of us, with two more currently being recruited, supporting the scientists in their work. I’ll give a quick introduction to our group.\n(slides)\n\n\nElizabeth Mamchits\nAffiliation: STFC/DAFNI\nTalk: Five Lessons from Developing and Supporting the DAFNI Research Platform\nSummary: Research software platforms need to balance robust engineering with the varied requirements of researchers from different disciplines. This talk uses the Data & Analytics Facility for National Infrastructure (DAFNI) platform as a case study to explore the challenges of developing, deploying and supporting a production research platform. Through a live demonstration, I will show how researchers interact with DAFNI before discussing the engineering decisions behind the platform, the role of user engagement in shaping development, and lessons learned from supporting an active research community. The session aims to share practical insights that other Research Software Engineers can apply when developing research-facing software and infrastructure.\n(slides)\n\n\nLewis Sampson\nAffiliation: STFC/DAFNI\nTalk: Through the lens of the DAFNI, maintaining a digital research infrastructure platform with industry standard tooling\nSummary: The DAFNI platform is supported by on-prem hardware and STFC hosted service, our team manages a Kubernetes cluster with GitOps deployment of APIs and other industry tooling. I will talk through the architecture and touch on the CI/CD cycle of our current platform with non-technical descriptions for the tooling involved. Then I’ll summarise with a pros/cons/recommendations that we’d like to make to others.\n(slides)"
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/talks.html#contributed-talks-2",
-    "href": "meetings/2026-07-31-bath/talks.html#contributed-talks-2",
-    "title": "Speakers and Talks - RSE South West at the University of Bath",
-    "section": "Contributed Talks 2",
-    "text": "Contributed Talks 2\n\nMateus Bernado-Harrigton\nAffiliation: Cardiff\nTalk: Pair Programming as Peer Mentorship: Building Research Software Communities One Session at a Time\n(slides)\n\n\nEvie Grace\nAffiliation: Jean Golding Institute, University of Bristol\nTalk: Plotting the route from research engineering to policy: a Quarto geospatial analytics toolkit built with and for local government\nSummary: Local authorities hold a wealth of geospatial transport data that has the power to provide critical insights into transport networks in their constituencies. However, this data may not be research-ready or maximised to the full due to constrained resources. Urban Ride Research is a collaboration between the University of Bristol and the West of England Combined Authority (WECA) to tackle this gap. We developed a Quarto toolkit for transport data analysis, including a dashboard with interactive plotting that draws on both WECA data and open-source demographic data to provide analytical insights. The toolkit is designed to be flexible to meet WECA’s needs: it is written in Python, and Quarto was chosen so that R developers can extend the work in their preferred language. It also supports easy customisation of analysis depending on the policy use case. To support longevity, we are developing training and documentation, so WECA has autonomy over the code and future development. A central use case has been WECA’s Kids Go Free scheme, that delivered over 910,000 free under-16 bus journeys in summer 2025, and which the toolkit allows analysts to interrogate by comparing usage patterns across holiday and term-time periods. Beyond data science, this collaboration has opened channels between local government and researchers, through a data sharing agreement and developing reusable analysis tools. The talk will explore the role of RSEs in working with local government to understand their needs, ambitions and policy landscape, to provide tools that empower policy makers in data-driven decision making.\n(slides)\n\n\nEmma Hogan\nAffiliation: Met Office\nTalk: What Happened Next? Advancing learning resources for iterative, customer-focused development of research software\nSummary: At the last RSE SW meeting in February 2026, I explored the need for learning resources to support iterative, customer-focused development practices that help deliver high-quality research software that lasts. In this lightning talk, I will reflect on progress since then, share emerging insights from activities carried out over the past few months, and discuss potential next steps for developing and promoting learning resources in this space.\n(slides)\n\n\nElvira Alier Retamar\nAffiliation: University of Bath\nTalk: Hot Topics Coming to DDaT\nSummary: Hot Topics Coming to Digital, Data and Technology Department at the University of Bath: Storage, HPC and Cyber Updates for Research Computing\n(slides)\n\n\nJosh Tyler\nAffiliation: Jean Golding Institute, University of Bristol\nTalk: Have I Learnt Python?\nSummary: The phrase “I read it better than I can code it” is one that is often said by R and Python users about the other language. Whilst they share many approaches and tools, there are some quirks that are quite fundamental. This talk will share some thoughts from an R user, whose first major Python project was to build a package from scratch, and whether that is a good way to learn. I will also showcase the final python Library and the GUI, which was built using shiny for Python.\n(slides)"
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/talks.html#contributed-talks-3",
-    "href": "meetings/2026-07-31-bath/talks.html#contributed-talks-3",
-    "title": "Speakers and Talks - RSE South West at the University of Bath",
-    "section": "Contributed Talks 3",
-    "text": "Contributed Talks 3\n\nFrancesco Devoto\nAffiliation: Met Office\nTalk: Machine Learning for Visibility Range Forecasting and Classification\nSummary: Autonomous vehicles (AVs) are becoming increasingly widespread, raising concerns about safety and the impact of adverse weather on their sensing and decision-making systems. By replacing the human driver with a suite of sensors and an Automated Driving System (ADS), it becomes essential to understand how these components perform under varying environmental conditions. AVs rely on multiple sensors to detect obstacles and avoid collisions; however, factors such as sunlight glare, rainfall, road spray, and water on sensors can significantly degrade performance. The ADS must be able to account for these effects and respond appropriately to ensure safe operation. In this project, I analyse meteorological data collected during an experimental campaign involving sensors used in autonomous vehicles and apply machine learning models to forecast and classify visibility ranges. The resulting models could be integrated into ADS frameworks to enhance situational awareness and improve safety under reduced-visibility conditions.\n(slides)\n\n\nHoney Singh Chauhan\nAffiliation: University of Bath\nTalk: Thousand calculations - multiple options: Choosing an HPC submission strategy\nSummary: Researchers often need to run hundreds, sometimes thousands, of independent calculations. The obvious question is usually, “How many CPUs should each job use?” But there is another question that matters just as much: how should all those jobs be submitted? In this study, I used Gaussian workloads to compare several common approaches, including individual jobs, Slurm arrays, throttled arrays, bundled jobs. I looked beyond the runtime of a single calculation and focused on the whole campaign: completion time, throughput, scheduler pressure etc. The aim was to find a submission strategy that is not only fast, but also practical, resilient and considerate of a shared HPC system.\n(slides)\n\n\nRita Rasteiro\nAffiliation: University of Bristol\nTalk: DEICAP: Measuring the Hidden Carbon Cost of Digital Research\nSummary: Despite rapid growth in digital infrastructure, most UK universities lack the tools, standards, and data models needed to quantify and integrate digital-related emissions into decision-making. DEICAP (Digital Emissions Integration for Climate Action Planning) addresses a critical gap in sustainability across universities by improving understanding of digital carbon emissions. The project will update and extend the University of Bristol’s existing digital emissions model to reflect new digital technologies and infrastructure and apply it across partner institutions. It will also develop shared tools and reporting frameworks to improve transparency and support carbon-informed decision-making, helping institutions reduce their digital carbon footprint and accelerate progress towards Net Zero.\n(slides)\n\n\nDr. Harry T Mason\nAffiliation: University of Bristol\nTalk: Assessing the impact of COVID-19 on neurodegenerative diseases in vaccinated and unvaccinated people, using the secure OpenSAFELY platform\nSummary: We used OpenSAFELY-TPP to access linked electronic health records from 18million English adults. We estimated adjusted hazard ratios (aHRs) comparing the incidence of cognitive impairment, dementia, and other conditions up to 5.5 years after COVID-19 in three cohorts (pre-vaccination; vaccinated; unvaccinated). Using OpenSAFELY allows us to access large amounts of linked secure data while also keeping our code open source. Due to the security of the platform, this transparency is allowed without violating the 5 safes principals. Incidence of most outcomes were elevated during weeks 0-4 after COVID-19 but attenuated beyond 4 weeks. Incidence of cognitive impairment remained elevated up to 4 years after COVID-19 (aHRs, pre-vaccination:1.13(1.09-1.17); vaccinated:1.15(1.11-1.19); unvaccinated:1.37(1.22-1.55)). Our findings suggest a potential longer-term impact of COVID-19 on cognitive health, particularly among individuals unvaccinated at the time of COVID-19 diagnosis.\n(slides)\n\n\nRoberto Scipioni\nAffiliation: Red Oak Consulting\nTalk: EasyBuild and EESSI the Initiative for Software Usage on HPCs\nSummary: A description of the EESSI Software Initiative that through the usage of files and software layers allows the usage of a big collection of software on diff infrastructures.\n(slides)\n\n\nAshutosh Shankarrao Londhe\nAffiliation: University of Bath\nTalk: EuroHPC Access for UK Researchers: Opportunities Beyond Local HPC\nSummary: EuroHPC provides UK researchers with free access to some of Europe’s most powerful supercomputing systems through competitive access calls, yet many researchers and Research Software Engineers remain unaware of these opportunities. This talk provides an overview of the EuroHPC programme, introduces the available access modes and the LUMI supercomputer, and explains how researchers can apply for compute allocations. Drawing on my experience of securing multiple successful EuroHPC awards for code development, benchmarking, and GPU enablement, I will share practical insights into the application process and discuss how EuroHPC resources can complement local HPC facilities, enabling larger-scale computational research without requiring dedicated project funding.\n(slides)"
-  },
-  {
-    "objectID": "meetings/2026-07-31-bath/talks.html#discussion",
-    "href": "meetings/2026-07-31-bath/talks.html#discussion",
-    "title": "Speakers and Talks - RSE South West at the University of Bath",
-    "section": "Discussion",
-    "text": "Discussion\n\nBen Westhenry\nAffiliation: Jean Golding Institute, University of Bristol\nDiscussion topic: How do you use GenAI for coding?\nSummary: How do you or your group use GenAI for coding? Do you get help from a chatbot, or do you use a fully agentic workflow? In this session, I’d like us to discuss what different people do, any tools or resources they make use of, and any barriers they face.\n(slides)"
+    "text": "We are a community of research software engineers mainly from the South West of the UK and GW4 Universities who are not affiliated with a larger regional RSE group.\nOur aim is to be a regional community for building networks, form collaborations and share knowledge. We are doing this through several meetings aimed to take place at regular intervals.\n\nBe part of our community!\nAll are welcome, whether or not you are from the South West of the UK, and whether or not you self-define as a Research Software Engineer (RSE).\nThe easiest way to communicate with everyone is via the #rse-south-west channel on the UK RSE Slack. Or join our mailing list to stay in touch with events!\n\nJoin our community"
   },
   {
     "objectID": "meetings/2025-06-23-bristol/index.html",
@@ -196,123 +56,53 @@
     "text": "Contact the organisers and other attendees\nThe easiest way to communicate with everyone is via the #rse-south-west channel on the UK RSE Slack instance.\nIf you would rather send us an email, please contact: rse-south-west-2025@bristol.ac.uk."
   },
   {
-    "objectID": "meetings/2025-02-10-met-office/index.html",
-    "href": "meetings/2025-02-10-met-office/index.html",
-    "title": "Meeting of South West RSE’s at the Met Office",
+    "objectID": "meetings/2026-07-31-bath/talks.html",
+    "href": "meetings/2026-07-31-bath/talks.html",
+    "title": "Speakers and Talks - RSE South West at the University of Bath",
     "section": "",
-    "text": "Monday 10 February 2025, 9:30am – 4:00pm (refreshments from 9:30am for a 10am start) Met Office Exeter HQ, Conference Room 1"
+    "text": "Speaker details for talks in the Friday 31st July 2026 programme."
   },
   {
-    "objectID": "meetings/2025-02-10-met-office/index.html#organisers",
-    "href": "meetings/2025-02-10-met-office/index.html#organisers",
-    "title": "Meeting of South West RSE’s at the Met Office",
-    "section": "Organisers",
-    "text": "Organisers\n\nEmma Hogan"
+    "objectID": "meetings/2026-07-31-bath/talks.html#introduction",
+    "href": "meetings/2026-07-31-bath/talks.html#introduction",
+    "title": "Speakers and Talks - RSE South West at the University of Bath",
+    "section": "Introduction",
+    "text": "Introduction\n\nStephen Cook\nAffiliation: University of Bath\nTalk: Introduction to the event\n\n\nJames Thomas\nAffiliation: Jean Golding Institute, University of Bristol\nTalk: Intro to the RSE South West mailing list and website"
   },
   {
-    "objectID": "meetings/2025-02-10-met-office/index.html#purpose",
-    "href": "meetings/2025-02-10-met-office/index.html#purpose",
-    "title": "Meeting of South West RSE’s at the Met Office",
-    "section": "Purpose",
-    "text": "Purpose\nRSEs in the South West are meeting in-person at Met Office Exeter HQ on Monday, February 10, 2025 to showcase interesting topics​, share knowledge and build networks. All are welcome if you are happy to travel! :)\nThere is value in holding in-person, one-day events for RSEs in the South West / GW4 (i.e. travel on the day / without staying overnight), as it enables all RSEs in the area, but especially those who are not part of a larger RSE group and / or are unable to attend the yearly national conference, to get together to share knowledge and build networks."
+    "objectID": "meetings/2026-07-31-bath/talks.html#keynote",
+    "href": "meetings/2026-07-31-bath/talks.html#keynote",
+    "title": "Speakers and Talks - RSE South West at the University of Bath",
+    "section": "Keynote",
+    "text": "Keynote\n\nEd Bennett\nAffiliation: University of Swansea\nTalk: SHAREing"
   },
   {
-    "objectID": "meetings/2025-02-10-met-office/index.html#agenda",
-    "href": "meetings/2025-02-10-met-office/index.html#agenda",
-    "title": "Meeting of South West RSE’s at the Met Office",
-    "section": "Agenda",
-    "text": "Agenda\n\n  \n    09:30\n    Arrive and refreshments\n  \n    10:00\n    \n      \n        Welcome\n        Emma Hogan, Met Office\n      \n  \n    10:10\n    \n      \n        Managing dependencies in a python data science project using uv\n        James Thomas, University of Bristol\n        \n          Slides and video\n        \n        \n          Abstract\n          A demonstration of new python tooling (uv) and how as an RSE or data scientist you might incorporate this into your project. Including the motivation for doing so, pros and cons, etc.\n        \n      \n  \n    10:40\n    \n      \n        Research Software Engineering at Plymouth Marine Laboratory (PML)\n        Jane Netting, Plymouth Marine Laboratory\n        \n          Abstract\n          Development of software for research has always been important at PML, particularly within the Earth Observation and Modelling groups. In recent years, with shifts to automated sensing, more advanced data processing and web-based tools we have seen an increased need for software development skills across all science areas in the organisation. The Digital Innovation and Marine Autonomy (DIMA) group at PML was established to work across science areas and the Research Software Engineering (RSE) team at PML sits within this. This talk will provide an introduction to Research Software Engineering at PML, how the group is structured and discuss some of the current projects we are working on.\n        \n      \n  \n    11:00\n    Refreshments\n  \n    11:15\n    \n      \n        LCAT - the Local Climate Adaptation Tool\n        Simon Kirby, University of Exeter\n        \n          Abstract\n          LCAT is a web tool that brings together climate, health and vulnerability research, supporting local policy makers as they address climate adaptation challenges. Developed by Simon in the Exeter RSE group, LCAT is the result of a co-design process with Cornwall County Council, and academic colleagues in Penryn. The tool is currently live, under continual development, and can be accessed at: https://lcat.uk. In this talk, I will give a demo of the tool, discuss its architecture and some technical details, and highlight some technical and non-technical challenges faced during its development and release. Questions on any aspects of the tool will be very welcome. Keywords: 3 tier web-app, React, Node, AWS, NetCDF, PostgreSQL, Python\n        \n      \n  \n    11:55\n    Lightning talks\n  \n    \n      \n        Git and GitHub Training for the Science Git Migration Project\n        Dimitrios Theodorakis, Met Office\n        \n          Abstract\n          The Met Office is migrating its codebases to Git and GitHub and such a large move requires training our staff in how to effectively work with Git and GitHub. Using Carpentries style lessons we have been trialling new Git and GitHub training for use by the Met Office and other organisations.\n        \n      \n  \n    \n      \n        The Transatlantic Data Science Academy\n        Damian Wilson, Met Office\n        \n          Abstract\n          The Transatlantic Data Science Academy is a collaboration between the Met Office and its US counterparts, the National Oceanic and Atmospheric Association (NOAA), looking at extending  career development advice and opportunities in the fields of research software engineering, data science, data engineering and data assimilation science. Over the last two years It has supported scientist visits, training and events (including this one!). In this presentation I will talk about its aims, some of its activities, and how we might take it into the future to support your careers.\n        \n      \n  \n    12:15\n    Lunch & networking\n  \n    13:15\n    \n      \n        The X-Cited programme for GW4 RTP career development\n        Nicole Whippey, University of Exeter\n        \n          Abstract\n          The X-Cited programme aims to improve RTP (research technical professional) career development through creating communities of practice, training opportunities, industry challenge projects, and introducing junior RTP roles into the career pathway. Creating GW4 communities of practice will facilitate knowledge sharing, expertise and networking; gaining visibility of skills and opportunities within GW4 and externally. The Digital Community of Practice will facilitate both understanding training needs and providing or sharing training opportunities for RSEs as well as all Digital RTPs. Industry challenge projects (ICPs) comprise a 3 day sandpit that result in project proposals for solving real world problems set by industry, and subsequent 2-month projects between GW4 RTPs and industry. ICPs will facilitate RTPs gaining experience of working with industry, and will showcase the capabilities, knowledge and skills, as well as facilities of GW4 institutions and their technicians to industry. This is hoped to build more industry and HE collaborations directly with RTPs instead of the traditional academic routes. Finally, 4 junior research technical professionals (1 RSE) will be recruited for two years to create new routes into becoming an RTP, and provide resources for projects whilst other RTPs are engaging on industry challenge projects.\n        \n      \n  \n    13:45\n    Group photo\n  \n    13:50\n    \n      \n        Tour of the Met Office\n        Andy Malcolm, Met Office\n      \n  \n    14:40\n    Refreshments\n  \n    14:55\n    \n      \n        Machine Learning (ML) Weather Forecasting and Experiment Tracking\n        Ben Fitzpatrick, Met Office\n        \n          Abstract\n          ML weather forecasting - current Met Office and Alan Turing Institute efforts to predict the weather with graph neural networks. Experiment tracking - current problems with tracking and discovering all our science work under Git/GitHub.\n        \n      \n  \n    15:35\n    \n      \n        Going fast: Isambard-AI\n        Richard Gilham, University of Bristol\n      \n  \n    15:55\n    \n      \n        Closing remarks\n        Emma Hogan, Met Office\n      \n  \n    16:00\n    End of day"
+    "objectID": "meetings/2026-07-31-bath/talks.html#contributed-talks-1",
+    "href": "meetings/2026-07-31-bath/talks.html#contributed-talks-1",
+    "title": "Speakers and Talks - RSE South West at the University of Bath",
+    "section": "Contributed Talks 1",
+    "text": "Contributed Talks 1\n\nTom Burnett\nAffiliation: University of Bath\nTalk: An Introduction to the IMI\nSummary: The Institution for Mathematical Innovation (IMI) adds value and Impact to research, creating interdisciplinary connections through the power of modelling, data science, and machine learning. We achieve this via the inclusion of Mathematical Innovation Research Associates (MIRAs) on grant submissions, through industrial and academic partnerships, and by supporting research excellence through our small grant scheme and grant enhancements.\n\n\nMiquel Perello Nieto\nAffiliation: University of Bristol\nTalk: Launching our Mathematics Innovation Initiative\nSummary: A team of academics and researchers from the University of Bristol is planning to create an Innovation Centre in Mathematics to help researchers connect with businesses, industry and government. The new team of Innovation Research Associates will bring mathematical insights into real-world projects and help organisations solve complex challenges.\n(slides)\n\n\nWilf Wilson\nAffiliation: Met Office\nTalk: SSEs in Space Weather at the Met Office\nSummary: Space weather forecasting is a relatively new area at the Met Office, and has been growing in recent years, including with the addition of Scientific Software Engineers. There are now three of us, with two more currently being recruited, supporting the scientists in their work. I’ll give a quick introduction to our group.\n(slides)\n\n\nElizabeth Mamchits\nAffiliation: STFC/DAFNI\nTalk: Five Lessons from Developing and Supporting the DAFNI Research Platform\nSummary: Research software platforms need to balance robust engineering with the varied requirements of researchers from different disciplines. This talk uses the Data & Analytics Facility for National Infrastructure (DAFNI) platform as a case study to explore the challenges of developing, deploying and supporting a production research platform. Through a live demonstration, I will show how researchers interact with DAFNI before discussing the engineering decisions behind the platform, the role of user engagement in shaping development, and lessons learned from supporting an active research community. The session aims to share practical insights that other Research Software Engineers can apply when developing research-facing software and infrastructure.\n(slides)\n\n\nLewis Sampson\nAffiliation: STFC/DAFNI\nTalk: Through the lens of the DAFNI, maintaining a digital research infrastructure platform with industry standard tooling\nSummary: The DAFNI platform is supported by on-prem hardware and STFC hosted service, our team manages a Kubernetes cluster with GitOps deployment of APIs and other industry tooling. I will talk through the architecture and touch on the CI/CD cycle of our current platform with non-technical descriptions for the tooling involved. Then I’ll summarise with a pros/cons/recommendations that we’d like to make to others.\n(slides)"
   },
   {
-    "objectID": "meetings/2025-02-10-met-office/index.html#code-of-conduct",
-    "href": "meetings/2025-02-10-met-office/index.html#code-of-conduct",
-    "title": "Meeting of South West RSE’s at the Met Office",
-    "section": "Code of conduct",
-    "text": "Code of conduct\nAll participants are expected to adhere to the Society of RSE code of conduct for events."
+    "objectID": "meetings/2026-07-31-bath/talks.html#contributed-talks-2",
+    "href": "meetings/2026-07-31-bath/talks.html#contributed-talks-2",
+    "title": "Speakers and Talks - RSE South West at the University of Bath",
+    "section": "Contributed Talks 2",
+    "text": "Contributed Talks 2\n\nMateus Bernado-Harrigton\nAffiliation: Cardiff\nTalk: Pair Programming as Peer Mentorship: Building Research Software Communities One Session at a Time\n(slides)\n\n\nEvie Grace\nAffiliation: Jean Golding Institute, University of Bristol\nTalk: Plotting the route from research engineering to policy: a Quarto geospatial analytics toolkit built with and for local government\nSummary: Local authorities hold a wealth of geospatial transport data that has the power to provide critical insights into transport networks in their constituencies. However, this data may not be research-ready or maximised to the full due to constrained resources. Urban Ride Research is a collaboration between the University of Bristol and the West of England Combined Authority (WECA) to tackle this gap. We developed a Quarto toolkit for transport data analysis, including a dashboard with interactive plotting that draws on both WECA data and open-source demographic data to provide analytical insights. The toolkit is designed to be flexible to meet WECA’s needs: it is written in Python, and Quarto was chosen so that R developers can extend the work in their preferred language. It also supports easy customisation of analysis depending on the policy use case. To support longevity, we are developing training and documentation, so WECA has autonomy over the code and future development. A central use case has been WECA’s Kids Go Free scheme, that delivered over 910,000 free under-16 bus journeys in summer 2025, and which the toolkit allows analysts to interrogate by comparing usage patterns across holiday and term-time periods. Beyond data science, this collaboration has opened channels between local government and researchers, through a data sharing agreement and developing reusable analysis tools. The talk will explore the role of RSEs in working with local government to understand their needs, ambitions and policy landscape, to provide tools that empower policy makers in data-driven decision making.\n(slides)\n\n\nEmma Hogan\nAffiliation: Met Office\nTalk: What Happened Next? Advancing learning resources for iterative, customer-focused development of research software\nSummary: At the last RSE SW meeting in February 2026, I explored the need for learning resources to support iterative, customer-focused development practices that help deliver high-quality research software that lasts. In this lightning talk, I will reflect on progress since then, share emerging insights from activities carried out over the past few months, and discuss potential next steps for developing and promoting learning resources in this space.\n(slides)\n\n\nElvira Alier Retamar\nAffiliation: University of Bath\nTalk: Hot Topics Coming to DDaT\nSummary: Hot Topics Coming to Digital, Data and Technology Department at the University of Bath: Storage, HPC and Cyber Updates for Research Computing\n(slides)\n\n\nJosh Tyler\nAffiliation: Jean Golding Institute, University of Bristol\nTalk: Have I Learnt Python?\nSummary: The phrase “I read it better than I can code it” is one that is often said by R and Python users about the other language. Whilst they share many approaches and tools, there are some quirks that are quite fundamental. This talk will share some thoughts from an R user, whose first major Python project was to build a package from scratch, and whether that is a good way to learn. I will also showcase the final python Library and the GUI, which was built using shiny for Python.\n(slides)"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Welcome to RSE South West",
-    "section": "",
-    "text": "We are a community of research software engineers mainly from the South West of the UK and GW4 Universities who are not affiliated with a larger regional RSE group.\nOur aim is to be a regional community for building networks, form collaborations and share knowledge. We are doing this through several meetings aimed to take place at regular intervals.\n\nBe part of our community!\nAll are welcome, whether or not you are from the South West of the UK, and whether or not you self-define as a Research Software Engineer (RSE).\nThe easiest way to communicate with everyone is via the #rse-south-west channel on the UK RSE Slack. Or join our mailing list to stay in touch with events!\n\nJoin our community"
+    "objectID": "meetings/2026-07-31-bath/talks.html#contributed-talks-3",
+    "href": "meetings/2026-07-31-bath/talks.html#contributed-talks-3",
+    "title": "Speakers and Talks - RSE South West at the University of Bath",
+    "section": "Contributed Talks 3",
+    "text": "Contributed Talks 3\n\nFrancesco Devoto\nAffiliation: Met Office\nTalk: Machine Learning for Visibility Range Forecasting and Classification\nSummary: Autonomous vehicles (AVs) are becoming increasingly widespread, raising concerns about safety and the impact of adverse weather on their sensing and decision-making systems. By replacing the human driver with a suite of sensors and an Automated Driving System (ADS), it becomes essential to understand how these components perform under varying environmental conditions. AVs rely on multiple sensors to detect obstacles and avoid collisions; however, factors such as sunlight glare, rainfall, road spray, and water on sensors can significantly degrade performance. The ADS must be able to account for these effects and respond appropriately to ensure safe operation. In this project, I analyse meteorological data collected during an experimental campaign involving sensors used in autonomous vehicles and apply machine learning models to forecast and classify visibility ranges. The resulting models could be integrated into ADS frameworks to enhance situational awareness and improve safety under reduced-visibility conditions.\n(slides)\n\n\nHoney Singh Chauhan\nAffiliation: University of Bath\nTalk: Thousand calculations - multiple options: Choosing an HPC submission strategy\nSummary: Researchers often need to run hundreds, sometimes thousands, of independent calculations. The obvious question is usually, “How many CPUs should each job use?” But there is another question that matters just as much: how should all those jobs be submitted? In this study, I used Gaussian workloads to compare several common approaches, including individual jobs, Slurm arrays, throttled arrays, bundled jobs. I looked beyond the runtime of a single calculation and focused on the whole campaign: completion time, throughput, scheduler pressure etc. The aim was to find a submission strategy that is not only fast, but also practical, resilient and considerate of a shared HPC system.\n(slides)\n\n\nRita Rasteiro\nAffiliation: University of Bristol\nTalk: DEICAP: Measuring the Hidden Carbon Cost of Digital Research\nSummary: Despite rapid growth in digital infrastructure, most UK universities lack the tools, standards, and data models needed to quantify and integrate digital-related emissions into decision-making. DEICAP (Digital Emissions Integration for Climate Action Planning) addresses a critical gap in sustainability across universities by improving understanding of digital carbon emissions. The project will update and extend the University of Bristol’s existing digital emissions model to reflect new digital technologies and infrastructure and apply it across partner institutions. It will also develop shared tools and reporting frameworks to improve transparency and support carbon-informed decision-making, helping institutions reduce their digital carbon footprint and accelerate progress towards Net Zero.\n(slides)\n\n\nDr. Harry T Mason\nAffiliation: University of Bristol\nTalk: Assessing the impact of COVID-19 on neurodegenerative diseases in vaccinated and unvaccinated people, using the secure OpenSAFELY platform\nSummary: We used OpenSAFELY-TPP to access linked electronic health records from 18million English adults. We estimated adjusted hazard ratios (aHRs) comparing the incidence of cognitive impairment, dementia, and other conditions up to 5.5 years after COVID-19 in three cohorts (pre-vaccination; vaccinated; unvaccinated). Using OpenSAFELY allows us to access large amounts of linked secure data while also keeping our code open source. Due to the security of the platform, this transparency is allowed without violating the 5 safes principals. Incidence of most outcomes were elevated during weeks 0-4 after COVID-19 but attenuated beyond 4 weeks. Incidence of cognitive impairment remained elevated up to 4 years after COVID-19 (aHRs, pre-vaccination:1.13(1.09-1.17); vaccinated:1.15(1.11-1.19); unvaccinated:1.37(1.22-1.55)). Our findings suggest a potential longer-term impact of COVID-19 on cognitive health, particularly among individuals unvaccinated at the time of COVID-19 diagnosis.\n(slides)\n\n\nRoberto Scipioni\nAffiliation: Red Oak Consulting\nTalk: EasyBuild and EESSI the Initiative for Software Usage on HPCs\nSummary: A description of the EESSI Software Initiative that through the usage of files and software layers allows the usage of a big collection of software on diff infrastructures.\n(slides)\n\n\nAshutosh Shankarrao Londhe\nAffiliation: University of Bath\nTalk: EuroHPC Access for UK Researchers: Opportunities Beyond Local HPC\nSummary: EuroHPC provides UK researchers with free access to some of Europe’s most powerful supercomputing systems through competitive access calls, yet many researchers and Research Software Engineers remain unaware of these opportunities. This talk provides an overview of the EuroHPC programme, introduces the available access modes and the LUMI supercomputer, and explains how researchers can apply for compute allocations. Drawing on my experience of securing multiple successful EuroHPC awards for code development, benchmarking, and GPU enablement, I will share practical insights into the application process and discuss how EuroHPC resources can complement local HPC facilities, enabling larger-scale computational research without requiring dedicated project funding.\n(slides)"
   },
   {
-    "objectID": "contact/index.html",
-    "href": "contact/index.html",
-    "title": "Contact us",
-    "section": "",
-    "text": "The easiest way to communicate with everyone is via the UK RSE Slack. First, sign up to the Society’s Slack, then when your account is approved, look for the #rse-south-west channel.\nIf you would rather send us an email, you can contact our organisers from across the South West on: south-west-organisers@society-rse.org."
-  },
-  {
-    "objectID": "join/index.html",
-    "href": "join/index.html",
-    "title": "Join our community",
-    "section": "",
-    "text": "All are welcome to be part of our South West community, whether or not you are from the South West of the UK, and whether or not you self-define as a Research Software Engineer (RSE)."
-  },
-  {
-    "objectID": "join/index.html#how-to-get-involved",
-    "href": "join/index.html#how-to-get-involved",
-    "title": "Join our community",
-    "section": "How to get involved",
-    "text": "How to get involved\n\nEvents\nYou can attend our meetings. There are 2-3 each year and they are organised to complement the national RSE conference, RSECon.\n\n\nMailing list\nIf you would like to get notifications about future events, you can join our mailing list:\n\nIf you have a Google Account, you can subscribe via our Google Groups page.\nIf you don’t have a Google Account, you can subscribe by sending a blank email to: south-west+subscribe@society-rse.org. Look out for an automated email and reply to that email to subscribe.\n\n\n\nSlack channel\nIf you’d like to communicate with other members of the group, the easiest way is via the UK RSE Slack. First, sign up to the Society’s Slack, then when your account is approved, look for the #rse-south-west channel."
-  },
-  {
-    "objectID": "meetings/next_meeting.html",
-    "href": "meetings/next_meeting.html",
-    "title": "RSE South West",
-    "section": "",
-    "text": "NoteNews\n\n\n\nNext meeting: TBC (Expected late 2026 or early 2027)"
-  },
-  {
-    "objectID": "meetings/2025-06-23-bristol/discussion.html",
-    "href": "meetings/2025-06-23-bristol/discussion.html",
-    "title": "Summary of discussion from the 23 June RSE South West meeting",
-    "section": "",
-    "text": "Discussion board from the meeting (read-only)"
-  },
-  {
-    "objectID": "meetings/2025-06-23-bristol/discussion.html#would-you-like-rse-south-west-to-be-a-distinct-group-and-what-would-you-like-to-see-from-this-group",
-    "href": "meetings/2025-06-23-bristol/discussion.html#would-you-like-rse-south-west-to-be-a-distinct-group-and-what-would-you-like-to-see-from-this-group",
-    "title": "Summary of discussion from the 23 June RSE South West meeting",
-    "section": "Would you like RSE South West to be a distinct group, and what would you like to see from this group?",
-    "text": "Would you like RSE South West to be a distinct group, and what would you like to see from this group?\n\nIn-person events are preferred over online for a regional group​\n\nYes, there was strong support for RSE South West to be a distinct group and focus on organising in person meetings.\nThe aim was to have four meetups a year. Three of these would be based in the South West, with the fourth being the annual RSE conference in September. The local meetups will rotate amongst member institutions, with the expectation that the larger groups in the University of Exeter, University of Bristol and the Met Office might do the majority of the hosting. Members from the Plymouth Marine Laboratory (PML) would also like to host future events (depending on funding).\nThe next meeting would aim to be in November/December 2025 and could potentially be hosted by the University of Exeter (to be confirmed).\nThe main costs for these events are catering and invited speaker travel. For catering, there was a suggestion that either:\n\na small contribution could be asked for (about £5) to cover this, or\ncatering could be limited to tea/coffee rather than also including lunch (though lunch was highlighted as an important networking opportunity as well).\n\n\n\n\nLocal identity\n\nWe would like to continue to extend invites to institutions in the South West of the UK, including the University of Bath, UK Hydrographic Office in Taunton and members of the GW4 Alliance.\nFor the longevity of the group​, there was a suggestion to set up a cross-institute commitee which could advise on events. This would require further discussion."
-  },
-  {
-    "objectID": "meetings/2025-06-23-bristol/discussion.html#what-works-well-about-how-you-are-organised-as-rses-is-there-anything-that-could-be-improved",
-    "href": "meetings/2025-06-23-bristol/discussion.html#what-works-well-about-how-you-are-organised-as-rses-is-there-anything-that-could-be-improved",
-    "title": "Summary of discussion from the 23 June RSE South West meeting",
-    "section": "What works well about how you are organised as RSEs? Is there anything that could be improved?",
-    "text": "What works well about how you are organised as RSEs? Is there anything that could be improved?\n\nMixture of the models that work (central / embedded)​\nGrowing pains​\nRemoving isolation & duplication / ensuring consistency​\nFunding models​\nContext switching​\nTech stack to support work​"
-  },
-  {
-    "objectID": "meetings/2025-06-23-bristol/discussion.html#what-software-best-practices-do-you-find-most-useful-what-would-you-put-in-an-rse-handbook",
-    "href": "meetings/2025-06-23-bristol/discussion.html#what-software-best-practices-do-you-find-most-useful-what-would-you-put-in-an-rse-handbook",
-    "title": "Summary of discussion from the 23 June RSE South West meeting",
-    "section": "What software best practices do you find most useful? What would you put in an RSE handbook?",
-    "text": "What software best practices do you find most useful? What would you put in an RSE handbook?\n\nHandbook – how to make it RSE-specific?​\n\nSee also: The Turing Way, Duck Book\n\nPotential topics\n\nAgreeing requirements – of researcher and of users​\nHow to write effective documentation​\nAdvice on Time & project management​\nWorking with different types of PIs\n\nHow to easily create material?\n\nCould use speed blogging to create a handbook - set up workshops to split into groups and write up as blogs after the meeting.\nCould focus on future talks being about best practices and save these recordings to start to build up a record of this"
-  },
-  {
-    "objectID": "meetings/2025-06-23-bristol/discussion.html#any-other-topics-to-discuss",
-    "href": "meetings/2025-06-23-bristol/discussion.html#any-other-topics-to-discuss",
-    "title": "Summary of discussion from the 23 June RSE South West meeting",
-    "section": "Any other topics to discuss?",
-    "text": "Any other topics to discuss?\n\nMeet at RSECon?​\n\nThere is a meeting event (possibly a regional RSE groups Birds of a Feather session) at RSECon25 which we should get involved in.\n\nUse of AI in coding​\n\nNo time to discuss but could be a good topic for the next meeting"
-  },
-  {
-    "objectID": "meetings/index.html",
-    "href": "meetings/index.html",
-    "title": "Meetings",
-    "section": "",
-    "text": "Our goal is to meet in-person a few times each year, rotating locations across the South West region. It is a day to showcase interesting topics, share knowledge and build networks.\nThese meetings aim to complement the annual RSE conference and be useful to those in the South West / GW4 who are not part of a larger RSE group."
-  },
-  {
-    "objectID": "meetings/index.html#code-of-conduct",
-    "href": "meetings/index.html#code-of-conduct",
-    "title": "Meetings",
-    "section": "Code of conduct",
-    "text": "Code of conduct\nAll participants are expected to adhere to the Society of RSE code of conduct for events."
+    "objectID": "meetings/2026-07-31-bath/talks.html#discussion",
+    "href": "meetings/2026-07-31-bath/talks.html#discussion",
+    "title": "Speakers and Talks - RSE South West at the University of Bath",
+    "section": "Discussion",
+    "text": "Discussion\n\nBen Westhenry\nAffiliation: Jean Golding Institute, University of Bristol\nDiscussion topic: How do you use GenAI for coding?\nSummary: How do you or your group use GenAI for coding? Do you get help from a chatbot, or do you use a fully agentic workflow? In this session, I’d like us to discuss what different people do, any tools or resources they make use of, and any barriers they face.\n(slides)"
   },
   {
     "objectID": "meetings/2026-07-31-bath/index.html",
@@ -439,5 +229,243 @@
     "title": "Meeting of South West RSE’s at the University of Exeter",
     "section": "Acknowledgement",
     "text": "Acknowledgement\nWe’re grateful to the Society of Research Software Engineering for providing financial support for this meeting.\n\n\n\nSociety of RSE logo (resized), used with permission. See https://society-rse.org/trademark-and-logo-policy/ for terms of use."
+  },
+  {
+    "objectID": "meetings/2025-02-10-met-office/index.html",
+    "href": "meetings/2025-02-10-met-office/index.html",
+    "title": "Meeting of South West RSE’s at the Met Office",
+    "section": "",
+    "text": "Monday 10 February 2025, 9:30am – 4:00pm (refreshments from 9:30am for a 10am start) Met Office Exeter HQ, Conference Room 1"
+  },
+  {
+    "objectID": "meetings/2025-02-10-met-office/index.html#organisers",
+    "href": "meetings/2025-02-10-met-office/index.html#organisers",
+    "title": "Meeting of South West RSE’s at the Met Office",
+    "section": "Organisers",
+    "text": "Organisers\n\nEmma Hogan"
+  },
+  {
+    "objectID": "meetings/2025-02-10-met-office/index.html#purpose",
+    "href": "meetings/2025-02-10-met-office/index.html#purpose",
+    "title": "Meeting of South West RSE’s at the Met Office",
+    "section": "Purpose",
+    "text": "Purpose\nRSEs in the South West are meeting in-person at Met Office Exeter HQ on Monday, February 10, 2025 to showcase interesting topics​, share knowledge and build networks. All are welcome if you are happy to travel! :)\nThere is value in holding in-person, one-day events for RSEs in the South West / GW4 (i.e. travel on the day / without staying overnight), as it enables all RSEs in the area, but especially those who are not part of a larger RSE group and / or are unable to attend the yearly national conference, to get together to share knowledge and build networks."
+  },
+  {
+    "objectID": "meetings/2025-02-10-met-office/index.html#agenda",
+    "href": "meetings/2025-02-10-met-office/index.html#agenda",
+    "title": "Meeting of South West RSE’s at the Met Office",
+    "section": "Agenda",
+    "text": "Agenda\n\n  \n    09:30\n    Arrive and refreshments\n  \n    10:00\n    \n      \n        Welcome\n        Emma Hogan, Met Office\n      \n  \n    10:10\n    \n      \n        Managing dependencies in a python data science project using uv\n        James Thomas, University of Bristol\n        \n          Slides and video\n        \n        \n          Abstract\n          A demonstration of new python tooling (uv) and how as an RSE or data scientist you might incorporate this into your project. Including the motivation for doing so, pros and cons, etc.\n        \n      \n  \n    10:40\n    \n      \n        Research Software Engineering at Plymouth Marine Laboratory (PML)\n        Jane Netting, Plymouth Marine Laboratory\n        \n          Abstract\n          Development of software for research has always been important at PML, particularly within the Earth Observation and Modelling groups. In recent years, with shifts to automated sensing, more advanced data processing and web-based tools we have seen an increased need for software development skills across all science areas in the organisation. The Digital Innovation and Marine Autonomy (DIMA) group at PML was established to work across science areas and the Research Software Engineering (RSE) team at PML sits within this. This talk will provide an introduction to Research Software Engineering at PML, how the group is structured and discuss some of the current projects we are working on.\n        \n      \n  \n    11:00\n    Refreshments\n  \n    11:15\n    \n      \n        LCAT - the Local Climate Adaptation Tool\n        Simon Kirby, University of Exeter\n        \n          Abstract\n          LCAT is a web tool that brings together climate, health and vulnerability research, supporting local policy makers as they address climate adaptation challenges. Developed by Simon in the Exeter RSE group, LCAT is the result of a co-design process with Cornwall County Council, and academic colleagues in Penryn. The tool is currently live, under continual development, and can be accessed at: https://lcat.uk. In this talk, I will give a demo of the tool, discuss its architecture and some technical details, and highlight some technical and non-technical challenges faced during its development and release. Questions on any aspects of the tool will be very welcome. Keywords: 3 tier web-app, React, Node, AWS, NetCDF, PostgreSQL, Python\n        \n      \n  \n    11:55\n    Lightning talks\n  \n    \n      \n        Git and GitHub Training for the Science Git Migration Project\n        Dimitrios Theodorakis, Met Office\n        \n          Abstract\n          The Met Office is migrating its codebases to Git and GitHub and such a large move requires training our staff in how to effectively work with Git and GitHub. Using Carpentries style lessons we have been trialling new Git and GitHub training for use by the Met Office and other organisations.\n        \n      \n  \n    \n      \n        The Transatlantic Data Science Academy\n        Damian Wilson, Met Office\n        \n          Abstract\n          The Transatlantic Data Science Academy is a collaboration between the Met Office and its US counterparts, the National Oceanic and Atmospheric Association (NOAA), looking at extending  career development advice and opportunities in the fields of research software engineering, data science, data engineering and data assimilation science. Over the last two years It has supported scientist visits, training and events (including this one!). In this presentation I will talk about its aims, some of its activities, and how we might take it into the future to support your careers.\n        \n      \n  \n    12:15\n    Lunch & networking\n  \n    13:15\n    \n      \n        The X-Cited programme for GW4 RTP career development\n        Nicole Whippey, University of Exeter\n        \n          Abstract\n          The X-Cited programme aims to improve RTP (research technical professional) career development through creating communities of practice, training opportunities, industry challenge projects, and introducing junior RTP roles into the career pathway. Creating GW4 communities of practice will facilitate knowledge sharing, expertise and networking; gaining visibility of skills and opportunities within GW4 and externally. The Digital Community of Practice will facilitate both understanding training needs and providing or sharing training opportunities for RSEs as well as all Digital RTPs. Industry challenge projects (ICPs) comprise a 3 day sandpit that result in project proposals for solving real world problems set by industry, and subsequent 2-month projects between GW4 RTPs and industry. ICPs will facilitate RTPs gaining experience of working with industry, and will showcase the capabilities, knowledge and skills, as well as facilities of GW4 institutions and their technicians to industry. This is hoped to build more industry and HE collaborations directly with RTPs instead of the traditional academic routes. Finally, 4 junior research technical professionals (1 RSE) will be recruited for two years to create new routes into becoming an RTP, and provide resources for projects whilst other RTPs are engaging on industry challenge projects.\n        \n      \n  \n    13:45\n    Group photo\n  \n    13:50\n    \n      \n        Tour of the Met Office\n        Andy Malcolm, Met Office\n      \n  \n    14:40\n    Refreshments\n  \n    14:55\n    \n      \n        Machine Learning (ML) Weather Forecasting and Experiment Tracking\n        Ben Fitzpatrick, Met Office\n        \n          Abstract\n          ML weather forecasting - current Met Office and Alan Turing Institute efforts to predict the weather with graph neural networks. Experiment tracking - current problems with tracking and discovering all our science work under Git/GitHub.\n        \n      \n  \n    15:35\n    \n      \n        Going fast: Isambard-AI\n        Richard Gilham, University of Bristol\n      \n  \n    15:55\n    \n      \n        Closing remarks\n        Emma Hogan, Met Office\n      \n  \n    16:00\n    End of day"
+  },
+  {
+    "objectID": "meetings/2025-02-10-met-office/index.html#code-of-conduct",
+    "href": "meetings/2025-02-10-met-office/index.html#code-of-conduct",
+    "title": "Meeting of South West RSE’s at the Met Office",
+    "section": "Code of conduct",
+    "text": "Code of conduct\nAll participants are expected to adhere to the Society of RSE code of conduct for events."
+  },
+  {
+    "objectID": "join/index.html",
+    "href": "join/index.html",
+    "title": "Join our community",
+    "section": "",
+    "text": "All are welcome to be part of our South West community, whether or not you are from the South West of the UK, and whether or not you self-define as a Research Software Engineer (RSE)."
+  },
+  {
+    "objectID": "join/index.html#how-to-get-involved",
+    "href": "join/index.html#how-to-get-involved",
+    "title": "Join our community",
+    "section": "How to get involved",
+    "text": "How to get involved\n\nEvents\nYou can attend our meetings. There are 2-3 each year and they are organised to complement the national RSE conference, RSECon.\n\n\nMailing list\nIf you would like to get notifications about future events, you can join our mailing list:\n\nIf you have a Google Account, you can subscribe via our Google Groups page.\nIf you don’t have a Google Account, you can subscribe by sending a blank email to: south-west+subscribe@society-rse.org. Look out for an automated email and reply to that email to subscribe.\n\n\n\nSlack channel\nIf you’d like to communicate with other members of the group, the easiest way is via the UK RSE Slack. First, sign up to the Society’s Slack, then when your account is approved, look for the #rse-south-west channel."
+  },
+  {
+    "objectID": "contact/index.html",
+    "href": "contact/index.html",
+    "title": "Contact us",
+    "section": "",
+    "text": "The easiest way to communicate with everyone is via the UK RSE Slack. First, sign up to the Society’s Slack, then when your account is approved, look for the #rse-south-west channel.\nIf you would rather send us an email, you can contact our organisers from across the South West on: south-west-organisers@society-rse.org."
+  },
+  {
+    "objectID": "meetings/2027-02-25-bristol/index.html",
+    "href": "meetings/2027-02-25-bristol/index.html",
+    "title": "Meeting of South West RSEs at the University of Bristol",
+    "section": "",
+    "text": "When: Thursday 25th February 2027, (timings TBC)\nWhere: University of Bristol\nWe are pleased to be hosting the first RSE South West meeting of 2027. This in-person event will showcase interesting and relevant topics and enable attendees to share knowledge and build networks.\nThis meeting aims to complement the annual RSECon conference and be useful to those in the South West of the UK, especially those who are not part of a larger RSE group.\nAll are welcome, whether or not you are from the South West of the UK, and whether or not you self-define as a Research Software Engineer (RSE)."
+  },
+  {
+    "objectID": "meetings/2027-02-25-bristol/index.html#registration",
+    "href": "meetings/2027-02-25-bristol/index.html#registration",
+    "title": "Meeting of South West RSEs at the University of Bristol",
+    "section": "Registration",
+    "text": "Registration\nRegister to attend (opens soon)\nDeadline for submission of talks: Sunday 31 January 2027\nRegistration closes: Sunday 7 February 2027Monday 20th July 2026"
+  },
+  {
+    "objectID": "meetings/2027-02-25-bristol/index.html#code-of-conduct",
+    "href": "meetings/2027-02-25-bristol/index.html#code-of-conduct",
+    "title": "Meeting of South West RSEs at the University of Bristol",
+    "section": "Code of conduct",
+    "text": "Code of conduct\nAll participants are expected to adhere to the Society of RSE code of conduct for events."
+  },
+  {
+    "objectID": "meetings/2027-02-25-bristol/index.html#contact-organisers",
+    "href": "meetings/2027-02-25-bristol/index.html#contact-organisers",
+    "title": "Meeting of South West RSEs at the University of Bristol",
+    "section": "Contact Organisers",
+    "text": "Contact Organisers\nThis event is being organised by the Jean Golding Institute at the University of Bristol.\nThe easiest way to communicate with everyone is via the #rse-south-west channel on the UK RSE Slack instance.\nIf you would rather send us an email, please contact: rse-south-west@bristol.ac.uk."
+  },
+  {
+    "objectID": "meetings/next_meeting.html",
+    "href": "meetings/next_meeting.html",
+    "title": "RSE South West",
+    "section": "",
+    "text": "NoteNews\n\n\n\nNext meeting: TBC (Expected late 2026 or early 2027)"
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "",
+    "text": "This report was jointly authored by Ruxandra Neatu, Tom Hawes, Kolen Cheung and Jeremy Pike.\nThe third RSE South West meeting took place at the University of Exeter, bringing together 52 participants from across the region. The programme featured two keynote talks and 12 short talks (5–10 minutes) organised around three themes: “Community and Recognition in RSE”, “Methods, Practices, and Tools” in Research Software, and “Beyond Academia”. The event was funded by the Society of Research Software Engineering through their Events & Initiatives Grant, and we would like to extend a big thank you for their support."
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#keynote-talks",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#keynote-talks",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "Keynote Talks",
+    "text": "Keynote Talks\nWe kicked off promptly at 10am with our first keynote speaker, Emma Hogan from the Met Office. Her interactive talk kept the audience engaged while also gathering live insights into people’s views on Scrum and collaboration with research teams.\nThe second keynote was delivered by Tom Green and Ana Price from Bristol Centre for Supercomputing (BriCS), home to the Isambard-AI and Isambard 3 systems. Their talk explored how modern HPC centres are reshaping roles to bridge systems administration and research software engineering, enabling researchers to work more effectively with increasingly complex software environments."
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#community-and-recognition-in-rse",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#community-and-recognition-in-rse",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "Community and Recognition in RSE",
+    "text": "Community and Recognition in RSE\nWe then moved into our first session of short talks, themed “Community and Recognition in RSE”. The session highlighted the many ways RSEs build and sustain communities across institutions and disciplines. A presentation on JOSS from Warrick Ball emphasised opportunities for RSEs to take the lead on research software publications and gain recognition for their contributions.\nSpeakers also introduced several teams and initiatives that support researchers and strengthen the RSE community. We heard about the RSE group at the University of Bath from Stephen Cook, the NERC Earth Observation Data Analysis and AI Service at Plymouth Marine Laboratory from Dan Clewley, and climate services work at the Met Office from Daniel Cubbon.\nMichael Pei highlighted the RSE-supported server infrastructure at the Bristol Composites Institute. Nicole Whippey gave an update on the X-Cited and GW4 initiatives from the University of Exeter, both of which aim to foster collaboration and connections across institutions."
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#lunch-and-walk",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#lunch-and-walk",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "Lunch and Walk",
+    "text": "Lunch and Walk\nWe had a buffet lunch in the foyer and common area, which made for great socialising and networking with both new and familiar colleagues. Fortunately, the weather held out, and we were able to get some fresh air with a short walk around the Reed Hall gardens, which were showing the first signs of spring with banks of early spring flowers."
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#methods-practices-and-tools-in-research-software",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#methods-practices-and-tools-in-research-software",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "Methods, Practices, and Tools in Research Software",
+    "text": "Methods, Practices, and Tools in Research Software\nSession 2 featured four fantastic lighting talks focused on “Methods, Practices, and Tools” in Research Software in an action packed 30 minutes!\nJames Frost (Met Office) opened with a showcase on automatically testing web interfaces with Playwright, highlighting the growing need for reliable, automated UI validation in RSE projects.\nKieren Pitts (University of Bristol) then demonstrated a Telegram bot that delivers seasonal climate forecasts directly to users, illustrating how messaging platforms can simplify the process.\nTom Bending (University of Exeter) discussed efforts to accelerate astrophysical simulations on GPUs, focussing on the challenges of adapting decades‑old CPU‑optimised code and showing some fascinating videos of star cluster formation.\nFinally, Fred Wobus (University of Exeter) explored whether an MCP server could serve as a flexible alternative to traditional command‑line clients, which was motivated by a project with Defra."
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#beyond-academia",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#beyond-academia",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "Beyond Academia",
+    "text": "Beyond Academia\nThe afternoon saw a session focussing on research software engineering outside of academia.\nJack Feltham from Syngenta spoke about working as a bioinformatician in the life sciences industry. He compared industry and academia, noting that academia often focuses on deep, exploratory work in small groups, while industry work typically involves multiple projects with a stronger emphasis on collaboration.\nJacob Tomlinson from NVIDIA then introduced GPU-accelerated data science with the RAPIDS libraries from the CUDA-X ecosystem. He highlighted how RAPIDS allows Python developers to use GPUs alongside familiar tools such as Pandas and Scikit-Learn without writing CUDA kernels.\nThroughout the event, both speakers emphasised that industry is not one monolithic entity and that there is a lot of variety in the work being done, encouraging us to bear this in mind when talking about how things are done in industry vs academia."
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#the-panel-discussion-quality-and-reproducibility-in-academia-and-industry",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#the-panel-discussion-quality-and-reproducibility-in-academia-and-industry",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "The Panel Discussion: Quality and Reproducibility in Academia and Industry",
+    "text": "The Panel Discussion: Quality and Reproducibility in Academia and Industry\nThe day concluded with a panel discussion on “Quality and Reproducibility in Academia and Industry”, featuring Emma Hogan (Met Office), Jacob Tomlinson (NVIDIA), Jack Feltham (Syngenta), and Dan Clewley (Plymouth Marine Laboratory), chaired by Kolen Cheung (University of Exeter).\nA clear consensus emerged: both academia and industry value quality and reproducibility, but the real challenge lies in balancing practices such as testing, documentation, and reproducibility with delivering results under time pressure. As Emma noted, drawing on Agile principles, the level of investment should ultimately be guided by stakeholder value. Ultimately reproducibility is a matter of degree, and that choosing the appropriate level for a given project is a skill every RSE must develop.\nThe discussion ended on a thought-provoking note when Jacob observed that much of industry’s open-source work, including GPU-accelerated software at NVIDIA, is developed in the open and subject to public scrutiny, whereas much academic work still happens behind closed doors."
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#pub-trip",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#pub-trip",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "Pub Trip!",
+    "text": "Pub Trip!\nOverall, it was a vibrant day, with the talks giving participants plenty to discuss as conversations continued into the pub at The Imperial, conveniently located on the way to Exeter St Davids station."
+  },
+  {
+    "objectID": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#acknowledgement",
+    "href": "meetings/2026-02-20-exeter/exeter-meeting-blog.html#acknowledgement",
+    "title": "Meeting report — University of Exeter (20 Feb 2026)",
+    "section": "Acknowledgement",
+    "text": "Acknowledgement\nWe’re grateful to the Society of Research Software Engineering for providing financial support for this meeting.\n\n\n\nSociety of RSE logo (resized), used with permission. See https://society-rse.org/trademark-and-logo-policy/ for terms of use."
+  },
+  {
+    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html",
+    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html",
+    "title": "Meeting report — University of Bath 31st July 2026",
+    "section": "",
+    "text": "This report was authored by Stephen Cook.\nThe fourth RSE South West regional group meeting took place on 31st July 2026. A total of 54 RSEs and people with related job-roles attended the in-person event at the University of Bath, hosted and organised by its RSE Facility. The event was funded by the Society of Research Software Engineering Events and Initiatives Grant.\nThe day involved one keynote talk, 16 talks and one discussion session. Attendees came from Universities (Bath, Bristol, Exeter, UWE and Swansea) as well as industry including the Met Office, Plymouth Marine Laboratory and DAFNI."
+  },
+  {
+    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html#talks",
+    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html#talks",
+    "title": "Meeting report — University of Bath 31st July 2026",
+    "section": "Talks",
+    "text": "Talks\nFollowing introductions from Stephen Cook representing the University of Bath and James Thomas representing RSE South West, Ed Bennett of Swansea University gave the keynote talk on the SHAREing network. Swansea had not previously been represented in the regional group meetings, and his engaging talk was well received and followed by questions from the room.\nThe other morning talks mostly had a “group introduction” theme, with presentations from Bath’s Institute for Mathematical Innovation, Bristol’s upcoming Mathematics Innovation Initiative, a space weather group at the Met Office, then ending with two talks from DAFNI. The two mathematical innovation groups represent teams with different concerns to those of RSEs, but similar models.\nThe afternoon was split into two presentation sessions broadly themed around projects and HPC. We heard from an SSI fellow from Cardiff University, four talks from University of Bristol, three from University of Bath, two from the Met Office and one from Red Oak Consulting. We closed out the day with a Padlet discussion session on use of GenAI for coding.\nAll abstracts and slides from the day, along with recordings from previous events, can be found on the meetings page for the regional group."
+  },
+  {
+    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html#breaks-and-social",
+    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html#breaks-and-social",
+    "title": "Meeting report — University of Bath 31st July 2026",
+    "section": "Breaks and Social",
+    "text": "Breaks and Social\nBetween sessions, attendees networked over hot drinks. Lunch was provided as a choose-your-own packed lunch which was taken outside to enjoy the weather.\nFollowing the event discussions continued over drinks and pizza at The Bell Inn in Bath."
+  },
+  {
+    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html#feedback",
+    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html#feedback",
+    "title": "Meeting report — University of Bath 31st July 2026",
+    "section": "Feedback",
+    "text": "Feedback\nEarly feedback is generally positive and suggests a desire for more emphasis on networking and discussion time at future events. There are already discussions as to a venue for the next event, so watch this space!"
+  },
+  {
+    "objectID": "meetings/2026-07-31-bath/bath-meeting-blog.html#acknowledgement",
+    "href": "meetings/2026-07-31-bath/bath-meeting-blog.html#acknowledgement",
+    "title": "Meeting report — University of Bath 31st July 2026",
+    "section": "Acknowledgement",
+    "text": "Acknowledgement\nThanks to the presenters for the great variety and quality of talks.\nWe’re grateful to the Society of Research Software Engineering for providing financial support for this meeting.\n\n\n\nSociety of RSE logo (resized), used with permission. See https://society-rse.org/trademark-and-logo-policy/ for terms of use."
+  },
+  {
+    "objectID": "meetings/index.html",
+    "href": "meetings/index.html",
+    "title": "Meetings",
+    "section": "",
+    "text": "Our goal is to meet in-person a few times each year, rotating locations across the South West region. It is a day to showcase interesting topics, share knowledge and build networks.\nThese meetings aim to complement the annual RSE conference and be useful to those in the South West / GW4 who are not part of a larger RSE group."
+  },
+  {
+    "objectID": "meetings/index.html#code-of-conduct",
+    "href": "meetings/index.html#code-of-conduct",
+    "title": "Meetings",
+    "section": "Code of conduct",
+    "text": "Code of conduct\nAll participants are expected to adhere to the Society of RSE code of conduct for events."
+  },
+  {
+    "objectID": "meetings/2025-06-23-bristol/discussion.html",
+    "href": "meetings/2025-06-23-bristol/discussion.html",
+    "title": "Summary of discussion from the 23 June RSE South West meeting",
+    "section": "",
+    "text": "Discussion board from the meeting (read-only)"
+  },
+  {
+    "objectID": "meetings/2025-06-23-bristol/discussion.html#would-you-like-rse-south-west-to-be-a-distinct-group-and-what-would-you-like-to-see-from-this-group",
+    "href": "meetings/2025-06-23-bristol/discussion.html#would-you-like-rse-south-west-to-be-a-distinct-group-and-what-would-you-like-to-see-from-this-group",
+    "title": "Summary of discussion from the 23 June RSE South West meeting",
+    "section": "Would you like RSE South West to be a distinct group, and what would you like to see from this group?",
+    "text": "Would you like RSE South West to be a distinct group, and what would you like to see from this group?\n\nIn-person events are preferred over online for a regional group​\n\nYes, there was strong support for RSE South West to be a distinct group and focus on organising in person meetings.\nThe aim was to have four meetups a year. Three of these would be based in the South West, with the fourth being the annual RSE conference in September. The local meetups will rotate amongst member institutions, with the expectation that the larger groups in the University of Exeter, University of Bristol and the Met Office might do the majority of the hosting. Members from the Plymouth Marine Laboratory (PML) would also like to host future events (depending on funding).\nThe next meeting would aim to be in November/December 2025 and could potentially be hosted by the University of Exeter (to be confirmed).\nThe main costs for these events are catering and invited speaker travel. For catering, there was a suggestion that either:\n\na small contribution could be asked for (about £5) to cover this, or\ncatering could be limited to tea/coffee rather than also including lunch (though lunch was highlighted as an important networking opportunity as well).\n\n\n\n\nLocal identity\n\nWe would like to continue to extend invites to institutions in the South West of the UK, including the University of Bath, UK Hydrographic Office in Taunton and members of the GW4 Alliance.\nFor the longevity of the group​, there was a suggestion to set up a cross-institute commitee which could advise on events. This would require further discussion."
+  },
+  {
+    "objectID": "meetings/2025-06-23-bristol/discussion.html#what-works-well-about-how-you-are-organised-as-rses-is-there-anything-that-could-be-improved",
+    "href": "meetings/2025-06-23-bristol/discussion.html#what-works-well-about-how-you-are-organised-as-rses-is-there-anything-that-could-be-improved",
+    "title": "Summary of discussion from the 23 June RSE South West meeting",
+    "section": "What works well about how you are organised as RSEs? Is there anything that could be improved?",
+    "text": "What works well about how you are organised as RSEs? Is there anything that could be improved?\n\nMixture of the models that work (central / embedded)​\nGrowing pains​\nRemoving isolation & duplication / ensuring consistency​\nFunding models​\nContext switching​\nTech stack to support work​"
+  },
+  {
+    "objectID": "meetings/2025-06-23-bristol/discussion.html#what-software-best-practices-do-you-find-most-useful-what-would-you-put-in-an-rse-handbook",
+    "href": "meetings/2025-06-23-bristol/discussion.html#what-software-best-practices-do-you-find-most-useful-what-would-you-put-in-an-rse-handbook",
+    "title": "Summary of discussion from the 23 June RSE South West meeting",
+    "section": "What software best practices do you find most useful? What would you put in an RSE handbook?",
+    "text": "What software best practices do you find most useful? What would you put in an RSE handbook?\n\nHandbook – how to make it RSE-specific?​\n\nSee also: The Turing Way, Duck Book\n\nPotential topics\n\nAgreeing requirements – of researcher and of users​\nHow to write effective documentation​\nAdvice on Time & project management​\nWorking with different types of PIs\n\nHow to easily create material?\n\nCould use speed blogging to create a handbook - set up workshops to split into groups and write up as blogs after the meeting.\nCould focus on future talks being about best practices and save these recordings to start to build up a record of this"
+  },
+  {
+    "objectID": "meetings/2025-06-23-bristol/discussion.html#any-other-topics-to-discuss",
+    "href": "meetings/2025-06-23-bristol/discussion.html#any-other-topics-to-discuss",
+    "title": "Summary of discussion from the 23 June RSE South West meeting",
+    "section": "Any other topics to discuss?",
+    "text": "Any other topics to discuss?\n\nMeet at RSECon?​\n\nThere is a meeting event (possibly a regional RSE groups Birds of a Feather session) at RSECon25 which we should get involved in.\n\nUse of AI in coding​\n\nNo time to discuss but could be a good topic for the next meeting"
   }
 ]
